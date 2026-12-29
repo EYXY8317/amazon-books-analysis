@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Amazon Books Analysis - generated data files
+data/*.csv
+books.db
